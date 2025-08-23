@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-  <title>MOTONEST</title>
+  <title>DriveAura</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -1323,7 +1323,7 @@
           <div class="footer-menu footer-menu-004 border-animation-left">
             <h5 class="widget-title text-uppercase mb-4">Contact Us</h5>
             <p>Do you have any questions or suggestions? <a href="mailto:contact@yourcompany.com"
-                class="item-anchor">motonest@gmail.com</a></p>
+                class="item-anchor">DriveAura@gmail.com</a></p>
             <p>Do you need support? Give us a call. <a href="tel:+43 720 11 52 78" class="item-anchor">+91 9876543210</a>
             </p>
           </div>
@@ -1388,7 +1388,7 @@
             </div>
           </div>
           <div class="col-md-6 text-end">
-            <p>© Copyright 2025 Motonest. All rights reserved. Design by 
+            <p>© Copyright 2025 DriveAura. All rights reserved. Design by 
                 <b>Project engineer</b> Distribution By 
              <b>Ether Services</b></p>
           </div>
@@ -1578,7 +1578,7 @@
     gap: 4px;
     padding: 10px 14px;
     background: #fff;
-    border: 1px solid #ead7bf;
+    border: 1px solid #1058dd;
     border-radius: 18px;
     align-self: flex-start;
     color: #333;
@@ -1588,7 +1588,7 @@
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: #d6c1a5;
+    background: #2e63e9;
     animation: blink 1.2s infinite;
   }
   
@@ -1687,7 +1687,28 @@
     outline: none;
     border-color: #d6c1a5;
   }
+
+.status {
+    font-size: 12px;
+    color: #2c05eb; /* black text */
+    font-weight: normal;
+    margin-left: 6px;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .online {
+    width: 8px;
+    height: 8px;
+    background: #07ee3d; /* green */
+    border-radius: 50%;
+    box-shadow: 0 0 6px #05ef3b; /* glow effect */
+    display: inline-block;
+  }
+
   
+
   /* Mobile Styles */
   @media (max-width: 600px) {
     #chatWidget {
@@ -1710,7 +1731,7 @@
   <button id="chatBtn"><i class="bi bi-chat-dots"></i></button>
   <div id="chatWidget">
     <div id="chatHeader">
-      <span>AI Agent </span>
+     <span>AI Agent <span class="status">online <span class="online"></span></span></span>
       <div class="tabs">
         <div class="tab-btn active" data-tab="chat"><i class="bi bi-chat-dots"></i></div>
         <div class="tab-btn" data-tab="faq">📖 FAQ</div>
@@ -1863,7 +1884,7 @@
       } else {
         // Show welcome message
         setTimeout(() => {
-          botReply("Hello! 👋 Welcome to CarX support! How can I assist you today?");
+          botReply("Hi ,  how can i assist you");
         }, 500);
       }
       
@@ -1946,7 +1967,7 @@
       
       if (saveToHistory) {
         chatHistory.push({ text, sender, time: new Date().toISOString() });
-        // localStorage.setItem('carx_chat_history', JSON.stringify(chatHistory));
+        localStorage.setItem('carx_chat_history', JSON.stringify(chatHistory));
       }
     }
     
@@ -2000,7 +2021,7 @@
         
         // Save to history
         chatHistory.push({ text, sender: 'bot', time: new Date().toISOString() });
-        // localStorage.setItem('carx_chat_history', JSON.stringify(chatHistory));
+        localStorage.setItem('carx_chat_history', JSON.stringify(chatHistory));
         
         receiveSound.play();
       }, 1200);
@@ -2044,7 +2065,7 @@
       } else if (lowerText.includes('accessory') || lowerText.includes('accessories')) {
         response = "We have premium accessories 🔧 including audio systems, safety features, and cosmetic upgrades. All come with 1-year warranty.";
       } else if (lowerText.includes('hello') || lowerText.includes('hi')) {
-        response = "Hello! 👋 Welcome to CarX support! How can I assist you today?";
+        response = "Hello! 👋 Welcome to DriveAura's 24/7 support! How can I assist you today?";
       } else if (lowerText.includes('thank')) {
         response = "You're welcome! 😊 Is there anything else I can help with?";
       } else if (lowerText.includes('sad') || lowerText.includes('unhappy')) {
