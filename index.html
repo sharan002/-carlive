@@ -1967,7 +1967,7 @@
       
       if (saveToHistory) {
         chatHistory.push({ text, sender, time: new Date().toISOString() });
-        localStorage.setItem('carx_chat_history', JSON.stringify(chatHistory));
+        // localStorage.setItem('carx_chat_history', JSON.stringify(chatHistory));
       }
     }
     
@@ -2021,7 +2021,7 @@
         
         // Save to history
         chatHistory.push({ text, sender: 'bot', time: new Date().toISOString() });
-        localStorage.setItem('carx_chat_history', JSON.stringify(chatHistory));
+        // localStorage.setItem('carx_chat_history', JSON.stringify(chatHistory));
         
         receiveSound.play();
       }, 1200);
